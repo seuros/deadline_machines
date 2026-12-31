@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/seuros/deadline_machines/compare/deadline-machines-v0.6.0...deadline-machines-v0.6.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([71d0ea3](https://github.com/seuros/deadline_machines/commit/71d0ea33039ddcc4013945b34f943f6d3f85031c))
+
 ## [0.6.0](https://github.com/seuros/deadline_machines/compare/deadline-machines-v0.5.0...deadline-machines-v0.6.0) (2026-11-17)
 
 
