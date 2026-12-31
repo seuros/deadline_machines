@@ -24,7 +24,12 @@ end
 
 # Native is required: no algorithm fallback. It validates and builds the
 # Deadline above and adds its arithmetic, so the class must exist first.
-require 'deadline_machines_native/deadline_machines_native'
+# Platform gems ship a binary per Ruby ABI; a source build leaves just one.
+begin
+  require "deadline_machines_native/#{RUBY_VERSION[/\A\d+\.\d+/]}/deadline_machines_native"
+rescue LoadError
+  require 'deadline_machines_native/deadline_machines_native'
+end
 
 module DeadlineMachines
   private_class_method :__deadline, :__deadline_of
