@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/seuros/deadline_machines/compare/deadline_machines/v0.2.1...deadline_machines/v0.2.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* ship Ruby 4.1 binaries in the platform gems ([2fe0eb4](https://github.com/seuros/deadline_machines/commit/2fe0eb4f237a74f21543da2e6d7dc3349b7d1dd8))
+
 ## [0.2.1](https://github.com/seuros/deadline_machines/compare/deadline_machines/v0.2.0...deadline_machines/v0.2.1) (2026-11-17)
 
 
