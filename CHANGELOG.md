@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.4](https://github.com/seuros/deadline_machines/compare/deadline_machines/v0.2.3...deadline_machines/v0.2.4) (2026-12-31)
+
+
+### Bug Fixes
+
+* report why a shipped native binary failed to load ([5dfc47e](https://github.com/seuros/deadline_machines/commit/5dfc47e4dd43d612fa13689f90fa46690b251b9c))
+
 ## [0.2.3](https://github.com/seuros/deadline_machines/compare/deadline_machines/v0.2.2...deadline_machines/v0.2.3) (2026-12-31)
 
 
